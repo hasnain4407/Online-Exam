@@ -2,8 +2,8 @@
 
 Responsive online exam platform for the SQROCK IT Solutions Web Development Internship (Phase 1, Task 4).
 
-- **Live demo:** LIVE_LINK
-- **Source code:** GITHUB_LINK
+- **Live demo:** https://online-exam-self.vercel.app/
+- **Source code:** https://github.com/hasnain4407/Online-Exam
 
 ## Screenshots
 | Home | Exams | Exam |
