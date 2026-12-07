@@ -1,0 +1,1292 @@
+[
+ {
+  "id": "html",
+  "title": "HTML",
+  "category": "Web Design",
+  "description": "Tags, forms, semantics and best practices of HTML.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "html-1",
+    "level": "Basic",
+    "q": "Which tag creates a hyperlink?",
+    "options": [
+     "<a>",
+     "<link>",
+     "<href>",
+     "<url>"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-2",
+    "level": "Basic",
+    "q": "Which is the largest heading tag?",
+    "options": [
+     "<h1>",
+     "<h6>",
+     "<head>",
+     "<heading>"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-3",
+    "level": "Basic",
+    "q": "Which attribute gives alternative text for an image?",
+    "options": [
+     "alt",
+     "title",
+     "src",
+     "text"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-4",
+    "level": "Basic",
+    "q": "Which tag creates an ordered (numbered) list?",
+    "options": [
+     "<ol>",
+     "<ul>",
+     "<li>",
+     "<dl>"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-5",
+    "level": "Medium",
+    "q": "Which of these is a semantic element?",
+    "options": [
+     "<article>",
+     "<div>",
+     "<span>",
+     "<b>"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-6",
+    "level": "Medium",
+    "q": "Which input type validates an email address?",
+    "options": [
+     "type=\"email\"",
+     "type=\"text\"",
+     "type=\"mail\"",
+     "type=\"address\""
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-7",
+    "level": "Medium",
+    "q": "What does <!DOCTYPE html> do?",
+    "options": [
+     "Tells the browser to use HTML5",
+     "Adds a comment",
+     "Links a CSS file",
+     "Sets the page title"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-8",
+    "level": "Medium",
+    "q": "Which attribute makes a form field mandatory?",
+    "options": [
+     "required",
+     "mandatory",
+     "validate",
+     "needed"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-9",
+    "level": "Advanced",
+    "q": "Which script attribute downloads the file in parallel and runs it after the HTML is parsed?",
+    "options": [
+     "defer",
+     "async",
+     "lazy",
+     "parallel"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "html-10",
+    "level": "Advanced",
+    "q": "Which meta tag makes a page responsive on phones?",
+    "options": [
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+     "<meta name=\"responsive\" content=\"true\">",
+     "<meta charset=\"UTF-8\">",
+     "<meta name=\"mobile\" content=\"yes\">"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "css",
+  "title": "CSS",
+  "category": "Web Design",
+  "description": "Selectors, box model, flexbox and responsive design.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "css-1",
+    "level": "Basic",
+    "q": "Which property changes the text colour?",
+    "options": [
+     "color",
+     "font-color",
+     "text-color",
+     "fgcolor"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-2",
+    "level": "Basic",
+    "q": "Which selector targets the element with id \"main\"?",
+    "options": [
+     "#main",
+     ".main",
+     "main",
+     "*main"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-3",
+    "level": "Basic",
+    "q": "Which declaration makes text bold?",
+    "options": [
+     "font-weight: bold",
+     "text-style: bold",
+     "font: bolder-text",
+     "bold: true"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-4",
+    "level": "Basic",
+    "q": "Which property changes the background colour?",
+    "options": [
+     "background-color",
+     "bgcolor",
+     "color-bg",
+     "back-color"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-5",
+    "level": "Medium",
+    "q": "What is the default value of the position property?",
+    "options": [
+     "static",
+     "relative",
+     "absolute",
+     "fixed"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-6",
+    "level": "Medium",
+    "q": "What does display: flex create?",
+    "options": [
+     "A flexible one-dimensional layout",
+     "A hidden element",
+     "An animation",
+     "A new font"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-7",
+    "level": "Medium",
+    "q": "Which unit is relative to the root font size?",
+    "options": [
+     "rem",
+     "em",
+     "px",
+     "pt"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-8",
+    "level": "Medium",
+    "q": "Which property adds space outside an element's border?",
+    "options": [
+     "margin",
+     "padding",
+     "spacing",
+     "gap"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-9",
+    "level": "Advanced",
+    "q": "Which selector type has the highest specificity (without inline styles)?",
+    "options": [
+     "ID selector",
+     "Class selector",
+     "Element selector",
+     "Universal selector"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "css-10",
+    "level": "Advanced",
+    "q": "What does @media (max-width: 600px) do?",
+    "options": [
+     "Applies styles when the viewport is 600px wide or less",
+     "Applies styles only at exactly 600px",
+     "Applies styles when the screen is wider than 600px",
+     "Applies styles only when printing"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "javascript",
+  "title": "JavaScript",
+  "category": "Programming",
+  "description": "Variables, arrays, closures, promises and the event loop.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "javascript-1",
+    "level": "Basic",
+    "q": "Which keyword declares a block-scoped variable that can be reassigned?",
+    "options": [
+     "let",
+     "var",
+     "const",
+     "int"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-2",
+    "level": "Basic",
+    "q": "What does typeof null return?",
+    "options": [
+     "\"object\"",
+     "\"null\"",
+     "\"undefined\"",
+     "\"number\""
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-3",
+    "level": "Basic",
+    "q": "Which method adds an item to the end of an array?",
+    "options": [
+     "push()",
+     "pop()",
+     "shift()",
+     "unshift()"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-4",
+    "level": "Basic",
+    "q": "What does === check?",
+    "options": [
+     "Value and type",
+     "Value only",
+     "Type only",
+     "Memory address of functions"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-5",
+    "level": "Medium",
+    "q": "What does Array.map() return?",
+    "options": [
+     "A new array",
+     "A single value",
+     "undefined",
+     "The same array modified"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-6",
+    "level": "Medium",
+    "q": "What does console.log(0.1 + 0.2 === 0.3) print?",
+    "options": [
+     "false",
+     "true",
+     "undefined",
+     "It throws an error"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-7",
+    "level": "Medium",
+    "q": "What is a closure?",
+    "options": [
+     "A function that remembers variables from its outer scope",
+     "A function without a name",
+     "A loop that never ends",
+     "A method that closes a window"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-8",
+    "level": "Medium",
+    "q": "Which keyword pauses an async function until a Promise settles?",
+    "options": [
+     "await",
+     "wait",
+     "pause",
+     "yield"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-9",
+    "level": "Advanced",
+    "q": "What does the event loop do?",
+    "options": [
+     "Runs queued callbacks when the call stack is empty",
+     "Compiles JavaScript to machine code",
+     "Makes loops run faster",
+     "Blocks until all promises finish"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "javascript-10",
+    "level": "Advanced",
+    "q": "What happens to Promise.all if one promise rejects?",
+    "options": [
+     "It rejects immediately with that error",
+     "It waits for all and then resolves",
+     "It ignores the rejection",
+     "It returns undefined"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "nodejs",
+  "title": "Node.js",
+  "category": "Programming",
+  "description": "Modules, the file system, servers and the event loop in Node.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "nodejs-1",
+    "level": "Basic",
+    "q": "What is Node.js?",
+    "options": [
+     "A JavaScript runtime built on the V8 engine",
+     "A web browser",
+     "A database",
+     "A CSS framework"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-2",
+    "level": "Basic",
+    "q": "Which command runs the file app.js?",
+    "options": [
+     "node app.js",
+     "run app.js",
+     "start app.js",
+     "npm app.js"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-3",
+    "level": "Basic",
+    "q": "Which core module is used to work with files?",
+    "options": [
+     "fs",
+     "http",
+     "path",
+     "os"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-4",
+    "level": "Basic",
+    "q": "Which function imports a CommonJS module?",
+    "options": [
+     "require()",
+     "include()",
+     "using()",
+     "load()"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-5",
+    "level": "Medium",
+    "q": "Which core module is used to create an HTTP server?",
+    "options": [
+     "http",
+     "fs",
+     "path",
+     "crypto"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-6",
+    "level": "Medium",
+    "q": "What is process.env used for?",
+    "options": [
+     "Reading environment variables",
+     "Reading file paths",
+     "Getting CPU temperature",
+     "Listing installed packages"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-7",
+    "level": "Medium",
+    "q": "Node.js handles many requests using...",
+    "options": [
+     "A single thread with non-blocking I/O",
+     "One new thread per request",
+     "Only blocking code",
+     "A compiled C++ server"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-8",
+    "level": "Medium",
+    "q": "What does module.exports do?",
+    "options": [
+     "Makes values available to other files",
+     "Imports a package",
+     "Starts the server",
+     "Deletes a module"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-9",
+    "level": "Advanced",
+    "q": "Which is the non-blocking way to read a file?",
+    "options": [
+     "fs.promises.readFile()",
+     "fs.readFileSync()",
+     "A while loop until the file loads",
+     "process.readFile()"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "nodejs-10",
+    "level": "Advanced",
+    "q": "What is the cluster module used for?",
+    "options": [
+     "Running several Node processes to use all CPU cores",
+     "Grouping database rows",
+     "Minifying code",
+     "Connecting to remote servers only"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "npm",
+  "title": "NPM and Packages",
+  "category": "Programming",
+  "description": "npm commands, package.json and popular Node packages.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "npm-1",
+    "level": "Basic",
+    "q": "What is npm used for?",
+    "options": [
+     "Managing JavaScript packages",
+     "Styling web pages",
+     "Registering domain names",
+     "Editing images"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-2",
+    "level": "Basic",
+    "q": "Which command installs all dependencies listed in package.json?",
+    "options": [
+     "npm install",
+     "npm start",
+     "npm build",
+     "npm run all"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-3",
+    "level": "Basic",
+    "q": "Which file lists a project's dependencies?",
+    "options": [
+     "package.json",
+     "index.html",
+     "deps.txt",
+     "node.config"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-4",
+    "level": "Basic",
+    "q": "Which folder stores installed packages?",
+    "options": [
+     "node_modules",
+     "packages",
+     "modules",
+     "lib"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-5",
+    "level": "Medium",
+    "q": "What is the difference between dependencies and devDependencies?",
+    "options": [
+     "devDependencies are only needed during development, like build tools",
+     "devDependencies are only needed in production",
+     "There is no difference",
+     "dependencies cannot be updated"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-6",
+    "level": "Medium",
+    "q": "Which package is a popular web framework for Node.js?",
+    "options": [
+     "Express",
+     "Mongoose",
+     "Lodash",
+     "Axios"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-7",
+    "level": "Medium",
+    "q": "What is Mongoose used for?",
+    "options": [
+     "Modelling MongoDB data in Node.js",
+     "Styling pages",
+     "Testing browsers",
+     "Compressing images"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-8",
+    "level": "Medium",
+    "q": "Which package is used to hash passwords?",
+    "options": [
+     "bcryptjs",
+     "cors",
+     "morgan",
+     "dotenv"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-9",
+    "level": "Advanced",
+    "q": "What does package-lock.json do?",
+    "options": [
+     "Records exact installed versions for repeatable installs",
+     "Protects the project with a password",
+     "Lists only development tools",
+     "Hides node_modules"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "npm-10",
+    "level": "Advanced",
+    "q": "What does ^ mean in the version \"^4.18.2\"?",
+    "options": [
+     "Allows minor and patch updates but not major ones",
+     "Allows only the exact version",
+     "Allows any version",
+     "Allows only patch updates"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "bootstrap",
+  "title": "Bootstrap",
+  "category": "Web Design",
+  "description": "Grid, components and utility classes in Bootstrap 5.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "bootstrap-1",
+    "level": "Basic",
+    "q": "What is Bootstrap?",
+    "options": [
+     "A CSS framework with ready-made components",
+     "A database",
+     "A JavaScript runtime",
+     "A text editor"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-2",
+    "level": "Basic",
+    "q": "Which class creates a centred, fixed-width layout container?",
+    "options": [
+     ".container",
+     ".box",
+     ".wrapper",
+     ".center"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-3",
+    "level": "Basic",
+    "q": "How many columns does the Bootstrap grid have per row?",
+    "options": [
+     "12",
+     "6",
+     "8",
+     "16"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-4",
+    "level": "Basic",
+    "q": "Which classes make a blue primary button?",
+    "options": [
+     "btn btn-primary",
+     "button-blue",
+     "btn-blue",
+     "primary-btn"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-5",
+    "level": "Medium",
+    "q": "What does col-md-6 mean?",
+    "options": [
+     "Half the width from medium screens upward",
+     "Six pixels wide",
+     "Six columns on mobile only",
+     "A margin of 6"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-6",
+    "level": "Medium",
+    "q": "Which class makes an image scale with its parent in Bootstrap 5?",
+    "options": [
+     "img-fluid",
+     "img-responsive",
+     "image-scale",
+     "fluid-img"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-7",
+    "level": "Medium",
+    "q": "Which utility adds a top margin of level 3?",
+    "options": [
+     "mt-3",
+     "m-top-3",
+     "margin-3",
+     "mt3"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-8",
+    "level": "Medium",
+    "q": "Which classes create a navbar that collapses on small screens?",
+    "options": [
+     "navbar navbar-expand-lg",
+     "navbar-small",
+     "nav-collapse",
+     "navbar-mobile"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-9",
+    "level": "Advanced",
+    "q": "Which breakpoint starts at 992px in Bootstrap 5?",
+    "options": [
+     "lg",
+     "md",
+     "xl",
+     "sm"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "bootstrap-10",
+    "level": "Advanced",
+    "q": "Which of these needs Bootstrap's JavaScript to work?",
+    "options": [
+     "Modal",
+     ".text-center",
+     ".container",
+     ".row"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "tailwind",
+  "title": "Tailwind CSS",
+  "category": "Web Design",
+  "description": "Utility classes, responsive prefixes, dark mode and Tailwind v4.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "tailwind-1",
+    "level": "Basic",
+    "q": "What is Tailwind CSS?",
+    "options": [
+     "A utility-first CSS framework",
+     "A state management library",
+     "A backend framework",
+     "A database"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-2",
+    "level": "Basic",
+    "q": "Which class adds padding on all sides at level 4?",
+    "options": [
+     "p-4",
+     "pad-4",
+     "padding-4",
+     "pd-4"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-3",
+    "level": "Basic",
+    "q": "Which class makes text red?",
+    "options": [
+     "text-red-500",
+     "red-text",
+     "color-red",
+     "font-red"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-4",
+    "level": "Basic",
+    "q": "Which class centres text?",
+    "options": [
+     "text-center",
+     "center-text",
+     "align-middle",
+     "text-mid"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-5",
+    "level": "Medium",
+    "q": "Which prefix applies a class from the medium breakpoint upward?",
+    "options": [
+     "md:",
+     "@md",
+     "medium-",
+     "screen:md"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-6",
+    "level": "Medium",
+    "q": "What does hover:bg-blue-600 do?",
+    "options": [
+     "Sets the background to blue-600 on hover",
+     "Always sets the background",
+     "Sets it on click",
+     "Sets it on mobile only"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-7",
+    "level": "Medium",
+    "q": "Which class creates a flex container?",
+    "options": [
+     "flex",
+     "d-flex",
+     "display-flex",
+     "flexbox"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-8",
+    "level": "Medium",
+    "q": "Which prefix styles an element in dark mode?",
+    "options": [
+     "dark:",
+     "night-",
+     "@dark",
+     "theme-dark"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-9",
+    "level": "Advanced",
+    "q": "How is Tailwind v4 imported in a CSS file?",
+    "options": [
+     "@import \"tailwindcss\";",
+     "@use tailwind;",
+     "#include tailwind",
+     "import tailwind from css"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "tailwind-10",
+    "level": "Advanced",
+    "q": "What is the purpose of an arbitrary value like w-[137px]?",
+    "options": [
+     "Using a custom value that is not in the default scale",
+     "Making the width random",
+     "Disabling responsiveness",
+     "Importing a font"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "math",
+  "title": "Mathematics",
+  "category": "School Subjects",
+  "description": "Percentages, fractions, algebra and word problems.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "math-1",
+    "level": "Basic",
+    "q": "What is 15% of 200?",
+    "options": [
+     "30",
+     "15",
+     "20",
+     "25"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-2",
+    "level": "Basic",
+    "q": "What is 7 x 8?",
+    "options": [
+     "56",
+     "54",
+     "48",
+     "64"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-3",
+    "level": "Basic",
+    "q": "What is the square root of 144?",
+    "options": [
+     "12",
+     "14",
+     "11",
+     "16"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-4",
+    "level": "Basic",
+    "q": "Which of these is a prime number?",
+    "options": [
+     "17",
+     "15",
+     "21",
+     "27"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-5",
+    "level": "Medium",
+    "q": "Solve for x: 2x + 6 = 20",
+    "options": [
+     "7",
+     "6",
+     "13",
+     "10"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-6",
+    "level": "Medium",
+    "q": "What is the area of a rectangle 12 long and 5 wide?",
+    "options": [
+     "60",
+     "34",
+     "17",
+     "120"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-7",
+    "level": "Medium",
+    "q": "What is 3/4 + 1/4?",
+    "options": [
+     "1",
+     "4/8",
+     "3/16",
+     "1/2"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-8",
+    "level": "Medium",
+    "q": "What is the average of 10, 20, 30 and 40?",
+    "options": [
+     "25",
+     "30",
+     "20",
+     "100"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-9",
+    "level": "Advanced",
+    "q": "A train travels 240 km in 4 hours. How far does it travel in 7 hours at the same speed?",
+    "options": [
+     "420 km",
+     "360 km",
+     "280 km",
+     "480 km"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "math-10",
+    "level": "Advanced",
+    "q": "What are the roots of x\u00b2 - 5x + 6 = 0?",
+    "options": [
+     "2 and 3",
+     "1 and 6",
+     "-2 and -3",
+     "5 and 6"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "islamiyat",
+  "title": "Islamiyat",
+  "category": "School Subjects",
+  "description": "Basic and well-known facts about Islam and its history.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "islamiyat-1",
+    "level": "Basic",
+    "q": "How many pillars of Islam are there?",
+    "options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-2",
+    "level": "Basic",
+    "q": "What is the holy book of Muslims?",
+    "options": [
+     "The Quran",
+     "The Torah",
+     "The Zabur",
+     "The Gita"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-3",
+    "level": "Basic",
+    "q": "In which city was Prophet Muhammad (PBUH) born?",
+    "options": [
+     "Makkah",
+     "Madinah",
+     "Taif",
+     "Jerusalem"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-4",
+    "level": "Basic",
+    "q": "Which is the first month of the Islamic calendar?",
+    "options": [
+     "Muharram",
+     "Ramadan",
+     "Rajab",
+     "Shawwal"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-5",
+    "level": "Medium",
+    "q": "How many Surahs are there in the Quran?",
+    "options": [
+     "114",
+     "110",
+     "120",
+     "99"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-6",
+    "level": "Medium",
+    "q": "Which Surah is the opening chapter of the Quran?",
+    "options": [
+     "Al-Fatiha",
+     "Al-Baqarah",
+     "Al-Ikhlas",
+     "Yaseen"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-7",
+    "level": "Medium",
+    "q": "Who was the first Caliph of Islam?",
+    "options": [
+     "Hazrat Abu Bakr (RA)",
+     "Hazrat Umar (RA)",
+     "Hazrat Usman (RA)",
+     "Hazrat Ali (RA)"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-8",
+    "level": "Medium",
+    "q": "In which cave did the first revelation come?",
+    "options": [
+     "Cave Hira",
+     "Cave Thawr",
+     "Cave of the Seven Sleepers",
+     "Cave Uhud"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-9",
+    "level": "Advanced",
+    "q": "In which year CE did the Hijrah to Madinah take place?",
+    "options": [
+     "622",
+     "610",
+     "632",
+     "570"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "islamiyat-10",
+    "level": "Advanced",
+    "q": "Which was the first major battle of Islam, fought in 2 AH?",
+    "options": [
+     "Badr",
+     "Uhud",
+     "Khandaq",
+     "Hunain"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "history",
+  "title": "Pakistan History",
+  "category": "School Subjects",
+  "description": "Key events and leaders in the history of Pakistan.",
+  "duration": 10,
+  "questions": [
+   {
+    "id": "history-1",
+    "level": "Basic",
+    "q": "On which date did Pakistan come into being?",
+    "options": [
+     "14 August 1947",
+     "23 March 1940",
+     "6 September 1965",
+     "25 December 1876"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-2",
+    "level": "Basic",
+    "q": "Who is known as Quaid-e-Azam?",
+    "options": [
+     "Muhammad Ali Jinnah",
+     "Liaquat Ali Khan",
+     "Allama Iqbal",
+     "Sir Syed Ahmad Khan"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-3",
+    "level": "Basic",
+    "q": "Who is the national poet of Pakistan?",
+    "options": [
+     "Allama Muhammad Iqbal",
+     "Faiz Ahmed Faiz",
+     "Mirza Ghalib",
+     "Ahmed Faraz"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-4",
+    "level": "Basic",
+    "q": "Which city was the first capital of Pakistan?",
+    "options": [
+     "Karachi",
+     "Lahore",
+     "Islamabad",
+     "Rawalpindi"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-5",
+    "level": "Medium",
+    "q": "In which year was the Lahore Resolution passed?",
+    "options": [
+     "1940",
+     "1930",
+     "1947",
+     "1935"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-6",
+    "level": "Medium",
+    "q": "Who gave the idea of a separate Muslim state in his 1930 Allahabad address?",
+    "options": [
+     "Allama Iqbal",
+     "Chaudhry Rahmat Ali",
+     "Liaquat Ali Khan",
+     "Fatima Jinnah"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-7",
+    "level": "Medium",
+    "q": "Who was the first Prime Minister of Pakistan?",
+    "options": [
+     "Liaquat Ali Khan",
+     "Khawaja Nazimuddin",
+     "Muhammad Ali Bogra",
+     "Huseyn Suhrawardy"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-8",
+    "level": "Medium",
+    "q": "In which year was Pakistan's first constitution enforced?",
+    "options": [
+     "1956",
+     "1947",
+     "1962",
+     "1973"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-9",
+    "level": "Advanced",
+    "q": "Who headed the Boundary Commission that drew the 1947 border?",
+    "options": [
+     "Sir Cyril Radcliffe",
+     "Lord Mountbatten",
+     "Lord Wavell",
+     "Sir Stafford Cripps"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "history-10",
+    "level": "Advanced",
+    "q": "In which year was the Battle of Plassey fought?",
+    "options": [
+     "1757",
+     "1857",
+     "1707",
+     "1799"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+]
