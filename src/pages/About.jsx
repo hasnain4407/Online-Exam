@@ -19,7 +19,7 @@ const About = () => (
 
     <h2 className="mt-8 text-xl font-bold">Contact</h2>
     <div className="card mt-3 space-y-3 p-5 text-sm">
-      <a href="tel:+923107729503" className="flex items-center gap-3 hover:text-blue-600"><Phone size={18} /> 0310-7729503</a>
+      <a href="tel:+923107729503" className="flex items-center gap-3 hover:text-blue-600"><Phone size={18} /> 0310-0000000</a>
       <a href="mailto:gcsrwp4407@gmail.com" className="flex items-center gap-3 break-all hover:text-blue-600"><Mail size={18} className="shrink-0" /> gcsrwp4407@gmail.com</a>
     </div>
 

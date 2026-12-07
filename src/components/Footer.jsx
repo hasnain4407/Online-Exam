@@ -31,7 +31,7 @@ const Footer = () => (
       <div>
         <p className="font-semibold">Contact</p>
         <ul className="mt-3 space-y-2 text-sm text-zinc-600 dark:text-zinc-400">
-          <li><a href="tel:+923107729503" className="flex items-center gap-2 hover:text-blue-600"><Phone size={15} /> 0310-7729503</a></li>
+          <li><a href="tel:+923107729503" className="flex items-center gap-2 hover:text-blue-600"><Phone size={15} /> 0310-0000000</a></li>
           <li><a href="mailto:gcsrwp4407@gmail.com" className="flex items-center gap-2 break-all hover:text-blue-600"><Mail size={15} className="shrink-0" /> gcsrwp4407@gmail.com</a></li>
           <li className="flex items-center gap-2"><MapPin size={15} /> Pakistan</li>
         </ul>
